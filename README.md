@@ -35,7 +35,7 @@ So I got myself a 3D Printer finally, and this is me tracking what I am printing
 
 ---
 
-## [Prints](prints/)
+## [Prints](prints/README.md)
 
 Explore projects organized into the following categories:
 1. **A1 Mods and Essentials**: Upgrades and modifications for the Bambu Lab A1.
@@ -51,13 +51,13 @@ Dive into my plans and wishlist:
 
 ---
 
-## [Filaments](filaments/)
+## [Filaments](filaments/README.md)
 - **Tracker**: A history of filaments I’ve used, am using, and plan to try.
 - **Gallery**: Pictures of filament setups and creative storage solutions.
 
 ---
 
-## [Tips and Tricks](tips-and-tricks/)
+## [Tips and Tricks](tips-and-tricks/README.md)
 
 Check out handy insights in the `tips-and-tricks/` folder, including:
 - Optimizing prints with the AMS Lite system.
